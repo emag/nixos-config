@@ -39,14 +39,14 @@
     packages = with pkgs; [
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
-      jetbrains-mono
+      nerd-fonts.jetbrains-mono
     ];
 
     fontconfig.defaultFonts = {
       sansSerif = [ "Noto Sans CJK JP" ];
       serif = [ "Noto Serif CJK JP" ];
       monospace = [
-        "JetBrains Mono"
+        "JetBrainsMono Nerd Font Mono"
         "Noto Sans Mono CJK JP"
       ];
     };

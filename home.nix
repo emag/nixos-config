@@ -103,6 +103,10 @@
 
   # GNOME user settings
   dconf.settings = {
+    "org/gnome/desktop/interface" = {
+      monospace-font-name = "JetBrainsMono Nerd Font Mono 11";
+    };
+
     "org/gnome/desktop/wm/preferences" = {
       audible-bell = false;
     };
