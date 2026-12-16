@@ -1,4 +1,4 @@
-{ config, lib, pkgs, codex-nix, mattpocock-skills, ... }:
+{ config, lib, pkgs, codex-nix, herdr-nix, mattpocock-skills, ... }:
 
 {
   home.username = "emag";
@@ -37,6 +37,7 @@
     }))
     wl-clipboard
     codex-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
+    herdr-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   # grill-with-docs composes grilling and domain-modeling.

@@ -13,6 +13,11 @@
 
     codex-nix.url = "github:SecBear/codex-nix";
 
+    herdr-nix = {
+      url = "github:herdrdev/herdr-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     mattpocock-skills = {
       url = "github:mattpocock/skills";
       flake = false;
@@ -26,6 +31,7 @@
       nixos-hardware,
       home-manager,
       codex-nix,
+      herdr-nix,
       mattpocock-skills,
       ...
     }:
@@ -46,7 +52,7 @@
 
 
             home-manager.extraSpecialArgs = {
-              inherit codex-nix mattpocock-skills;
+              inherit codex-nix herdr-nix mattpocock-skills;
             };
 
             home-manager.backupFileExtension = "backup";
