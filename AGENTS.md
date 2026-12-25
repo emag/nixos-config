@@ -14,13 +14,16 @@ There are no separate source, test, or asset directories. Place system settings 
 
 ## Build, Test, and Development Commands
 
-Run commands from the repository root:
+Use the recipes in `justfile` from the repository root:
 
-- `nix flake check`: evaluate the flake and run any declared checks.
-- `nixos-rebuild build --flake .#nixos`: build the system without activating it.
-- `sudo nixos-rebuild test --flake .#nixos`: activate the configuration temporarily, without making it the boot default.
-- `sudo nixos-rebuild switch --flake .#nixos`: activate the configuration and make it the boot default.
-- `nix flake update`: update dependency pins; review the resulting `flake.lock` diff.
+- `just`: list available recipes.
+- `just check`: evaluate the flake and run any declared checks.
+- `just build`: build the system without activating it.
+- `just test`: activate the configuration temporarily, without making it the boot default.
+- `just switch`: activate the configuration and make it the boot default.
+- `just update`: update only the `nixpkgs` dependency pin.
+- `just update-all`: update all flake dependency pins.
+- `just diff`: review the resulting `flake.lock` diff after updating dependencies.
 
 ## Coding Style & Naming Conventions
 
