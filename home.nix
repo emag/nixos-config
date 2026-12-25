@@ -37,6 +37,7 @@
     }))
     wl-clipboard
     libnotify # notify-send for herdr's system notifications.
+    claude-code
     codex-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
     herdr-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
